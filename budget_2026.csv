@@ -1,0 +1,121 @@
+month,account,category,budget,prior_year
+2026-01,Citrus sales,Revenue,1080000,1026053
+2026-01,Grape sales,Revenue,720000,676105
+2026-01,Harvest labor,Cost of sales,378000,352225
+2026-01,Packing materials,Cost of sales,135000,128575
+2026-01,Fuel & diesel,Cost of sales,60000,55819
+2026-01,Chemicals & fertilizer,Cost of sales,95000,92111
+2026-01,Salaries & benefits,Operating expenses,260000,248096
+2026-01,Repairs & maintenance,Operating expenses,55000,52186
+2026-01,Utilities,Operating expenses,38000,34057
+2026-01,Insurance,Operating expenses,22000,19227
+2026-02,Citrus sales,Revenue,1020000,893857
+2026-02,Grape sales,Revenue,680000,611525
+2026-02,Harvest labor,Cost of sales,357000,341388
+2026-02,Packing materials,Cost of sales,127500,108290
+2026-02,Fuel & diesel,Cost of sales,60000,56884
+2026-02,Chemicals & fertilizer,Cost of sales,95000,84435
+2026-02,Salaries & benefits,Operating expenses,260000,236823
+2026-02,Repairs & maintenance,Operating expenses,55000,54584
+2026-02,Utilities,Operating expenses,38000,36051
+2026-02,Insurance,Operating expenses,22000,20386
+2026-03,Citrus sales,Revenue,960000,916242
+2026-03,Grape sales,Revenue,640000,576639
+2026-03,Harvest labor,Cost of sales,336000,337463
+2026-03,Packing materials,Cost of sales,120000,118125
+2026-03,Fuel & diesel,Cost of sales,60000,55460
+2026-03,Chemicals & fertilizer,Cost of sales,95000,93147
+2026-03,Salaries & benefits,Operating expenses,260000,247775
+2026-03,Repairs & maintenance,Operating expenses,55000,51835
+2026-03,Utilities,Operating expenses,38000,35999
+2026-03,Insurance,Operating expenses,22000,22166
+2026-04,Citrus sales,Revenue,900000,862313
+2026-04,Grape sales,Revenue,600000,573054
+2026-04,Harvest labor,Cost of sales,315000,291951
+2026-04,Packing materials,Cost of sales,112500,110919
+2026-04,Fuel & diesel,Cost of sales,60000,53824
+2026-04,Chemicals & fertilizer,Cost of sales,95000,92708
+2026-04,Salaries & benefits,Operating expenses,260000,242183
+2026-04,Repairs & maintenance,Operating expenses,55000,55015
+2026-04,Utilities,Operating expenses,38000,35603
+2026-04,Insurance,Operating expenses,22000,20680
+2026-05,Citrus sales,Revenue,960000,895564
+2026-05,Grape sales,Revenue,640000,617026
+2026-05,Harvest labor,Cost of sales,336000,316548
+2026-05,Packing materials,Cost of sales,120000,113945
+2026-05,Fuel & diesel,Cost of sales,60000,59799
+2026-05,Chemicals & fertilizer,Cost of sales,95000,90158
+2026-05,Salaries & benefits,Operating expenses,260000,243465
+2026-05,Repairs & maintenance,Operating expenses,55000,52238
+2026-05,Utilities,Operating expenses,38000,34138
+2026-05,Insurance,Operating expenses,22000,19414
+2026-06,Citrus sales,Revenue,1140000,1069116
+2026-06,Grape sales,Revenue,760000,726987
+2026-06,Harvest labor,Cost of sales,399000,365776
+2026-06,Packing materials,Cost of sales,142500,136546
+2026-06,Fuel & diesel,Cost of sales,60000,56577
+2026-06,Chemicals & fertilizer,Cost of sales,95000,92919
+2026-06,Salaries & benefits,Operating expenses,260000,236250
+2026-06,Repairs & maintenance,Operating expenses,55000,52328
+2026-06,Utilities,Operating expenses,38000,36495
+2026-06,Insurance,Operating expenses,22000,21755
+2026-07,Citrus sales,Revenue,1320000,1258715
+2026-07,Grape sales,Revenue,880000,831825
+2026-07,Harvest labor,Cost of sales,462000,417992
+2026-07,Packing materials,Cost of sales,165000,142701
+2026-07,Fuel & diesel,Cost of sales,60000,52809
+2026-07,Chemicals & fertilizer,Cost of sales,95000,87037
+2026-07,Salaries & benefits,Operating expenses,260000,248362
+2026-07,Repairs & maintenance,Operating expenses,55000,54998
+2026-07,Utilities,Operating expenses,38000,36000
+2026-07,Insurance,Operating expenses,22000,20759
+2026-08,Citrus sales,Revenue,1500000,1490915
+2026-08,Grape sales,Revenue,1000000,947952
+2026-08,Harvest labor,Cost of sales,525000,485602
+2026-08,Packing materials,Cost of sales,187500,187553
+2026-08,Fuel & diesel,Cost of sales,60000,59318
+2026-08,Chemicals & fertilizer,Cost of sales,95000,87611
+2026-08,Salaries & benefits,Operating expenses,260000,241174
+2026-08,Repairs & maintenance,Operating expenses,55000,51424
+2026-08,Utilities,Operating expenses,38000,34005
+2026-08,Insurance,Operating expenses,22000,22356
+2026-09,Citrus sales,Revenue,1560000,1416225
+2026-09,Grape sales,Revenue,1040000,1046543
+2026-09,Harvest labor,Cost of sales,546000,514146
+2026-09,Packing materials,Cost of sales,195000,171514
+2026-09,Fuel & diesel,Cost of sales,60000,56944
+2026-09,Chemicals & fertilizer,Cost of sales,95000,87391
+2026-09,Salaries & benefits,Operating expenses,260000,241391
+2026-09,Repairs & maintenance,Operating expenses,55000,49812
+2026-09,Utilities,Operating expenses,38000,38130
+2026-09,Insurance,Operating expenses,22000,21157
+2026-10,Citrus sales,Revenue,1440000,1342590
+2026-10,Grape sales,Revenue,960000,936195
+2026-10,Harvest labor,Cost of sales,504000,475747
+2026-10,Packing materials,Cost of sales,180000,179471
+2026-10,Fuel & diesel,Cost of sales,60000,57918
+2026-10,Chemicals & fertilizer,Cost of sales,95000,84999
+2026-10,Salaries & benefits,Operating expenses,260000,257051
+2026-10,Repairs & maintenance,Operating expenses,55000,53442
+2026-10,Utilities,Operating expenses,38000,37363
+2026-10,Insurance,Operating expenses,22000,20499
+2026-11,Citrus sales,Revenue,1260000,1198723
+2026-11,Grape sales,Revenue,840000,843688
+2026-11,Harvest labor,Cost of sales,441000,440554
+2026-11,Packing materials,Cost of sales,157500,146410
+2026-11,Fuel & diesel,Cost of sales,60000,56285
+2026-11,Chemicals & fertilizer,Cost of sales,95000,88246
+2026-11,Salaries & benefits,Operating expenses,260000,252925
+2026-11,Repairs & maintenance,Operating expenses,55000,52127
+2026-11,Utilities,Operating expenses,38000,37235
+2026-11,Insurance,Operating expenses,22000,19274
+2026-12,Citrus sales,Revenue,1140000,1154435
+2026-12,Grape sales,Revenue,760000,719068
+2026-12,Harvest labor,Cost of sales,399000,389909
+2026-12,Packing materials,Cost of sales,142500,134597
+2026-12,Fuel & diesel,Cost of sales,60000,56090
+2026-12,Chemicals & fertilizer,Cost of sales,95000,92010
+2026-12,Salaries & benefits,Operating expenses,260000,255575
+2026-12,Repairs & maintenance,Operating expenses,55000,51804
+2026-12,Utilities,Operating expenses,38000,35868
+2026-12,Insurance,Operating expenses,22000,21503
